@@ -10,7 +10,7 @@ My name is Rúben, and I'm a quantitative researcher using geospatial data, econ
 ### Past work includes...
 
 🌍 **Measuring firm-level biodiversity exposure**: a global geospatial model linking ~5 million geocoded facilities of ~26,000 firms to 1 km Biodiversity Intactness Index maps across 182 countries (2007–2022), extended through supply chains to each firm's suppliers and customers. *(Submitted to Management Science)*\
-🚓 **UK police stop and search**: a machine-learning model trained on stop-and-search records and served through a prediction API, built as my Lisbon Data Science Academy final project. [[Repo](https://github.com/BelchiorCarat/Stop_and_Search_UK_Police)]\
+🚓 **UK police stop and search**: a machine-learning model trained on stop-and-search records and served through a prediction API, built as my Lisbon Data Science Academy final project.\
 💬 **Textual-analysis hackathon**: designed a hackathon on textual analysis (NLP) for the Lisbon Data Science Academy.\
 🏦 **Banco de Portugal**: cleaning, aggregating and analysing data on the central government's investment portfolio.
 
