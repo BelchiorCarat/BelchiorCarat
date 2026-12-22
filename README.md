@@ -5,7 +5,7 @@ My name is Rúben, and I'm a quantitative researcher using geospatial data, econ
 ### I'm currently working on...
 
 📝 Taking my biodiversity-finance papers through peer review\
-🔎 Looking for my next role in quantitative research, data science or risk analytics
+🔎 Looking for my next role 
 
 ### Past work includes...
 
