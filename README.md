@@ -7,6 +7,8 @@ My name is Rúben, and I'm a quantitative researcher using geospatial data, econ
 📝 Taking my biodiversity-finance papers through peer review\
 🔎 Looking for my next role 
 
+[//]: # "Comment shows?"
+
 ### Past work includes...
 
 🌍 **Measuring firm-level biodiversity exposure**: a global geospatial model linking ~5 million geocoded facilities of ~26,000 firms to 1 km Biodiversity Intactness Index maps across 182 countries (2007–2022), extended through supply chains to each firm's suppliers and customers. *(Submitted to Management Science)*\
